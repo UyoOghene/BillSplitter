@@ -1,0 +1,11 @@
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\bin\Debug\net8.0\BillSplitter.Lib.deps.json
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\bin\Debug\net8.0\BillSplitter.Lib.dll
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\bin\Debug\net8.0\BillSplitter.Lib.pdb
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\BillSplitter.Lib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\BillSplitter.Lib.AssemblyInfoInputs.cache
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\BillSplitter.Lib.AssemblyInfo.cs
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\BillSplitter.Lib.csproj.CoreCompileInputs.cache
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\BillSplitter.Lib.dll
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\refint\BillSplitter.Lib.dll
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\BillSplitter.Lib.pdb
+C:\Users\Mystique\Desktop\cambrian apps code\BillSplitter\BillSplitter.Lib\obj\Debug\net8.0\ref\BillSplitter.Lib.dll
